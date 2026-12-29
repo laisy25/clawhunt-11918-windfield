@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>群岛信风 · 合成风场粒子图</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage" id="stage">
+    <svg id="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"
+         role="img" aria-labelledby="sceneTitle sceneDesc" focusable="false">
+      <title id="sceneTitle">群岛信风 · 合成风场粒子图</title>
+      <desc id="sceneDesc">480 个粒子沿 17×9 合成风场漂移，颜色表示风速，可拖拽制造涡旋；数据为虚构合成。</desc>
+    </svg>
+
+    <header class="hud hud-top">
+      <p class="eyebrow">VISUAL CODING · SVG 与动画 · 粒子效果</p>
+      <h1>群岛信风</h1>
+      <p class="subtitle">ARCHIPELAGO TRADE WINDS · SYNTHETIC FIELD</p>
+    </header>
+
+    <aside class="hud legend" aria-label="风速图例">
+      <h2>风速 m/s</h2>
+      <ul id="legendList"></ul>
+    </aside>
+
+    <section class="hud controls" aria-label="控制面板">
+      <div class="row">
+        <button id="playBtn" type="button" aria-pressed="true">暂停动画</button>
+        <button id="resetBtn" type="button">重置</button>
+        <button id="snapBtn" type="button">导出 SVG</button>
+      </div>
+      <div class="sliders">
+        <label for="countSlider">
+          <span class="lab"><span>粒子数量</span><output id="countOut" for="countSlider">480</output></span>
+          <input id="countSlider" type="range" min="240" max="900" step="60" value="480">
+        </label>
+        <label for="speedSlider">
+          <span class="lab"><span>播放速度</span><output id="speedOut" for="speedSlider">×1.00</output></span>
+          <input id="speedSlider" type="range" min="0.25" max="2" step="0.25" value="1">
+        </label>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite">加载中…</p>
+    </section>
+
+    <footer class="hud footer">
+      <span>虚构合成风场 · 非真实气象数据</span>
+      <span class="gridmeta">seed <b id="seedOut">11918</b> · <span id="countFoot">480</span> 粒子 · 17×9 合成网格</span>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

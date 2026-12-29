@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "id": "archipelago-windfield-tokens",
+    "version": "1.0",
+    "note": "Original design tokens for task #11918. Colours, particle constants, pointer constants and basemap geometry are the single source of truth for the visual brief. No third-party design system is copied."
+  },
+  "palette": {
+    "bgTop": "#050e1c",
+    "bgBottom": "#0b2138",
+    "halo": "#1c4a6e",
+    "grid": "#7fa6e0",
+    "gridOpacity": 0.085,
+    "islandFill": "#0b2433",
+    "islandStroke": "#2f6275",
+    "islandStrokeOpacity": 0.85,
+    "ink": "#e8f1ff",
+    "muted": "#9db4d6",
+    "accent": "#7fe3d4",
+    "warm": "#ffd479",
+    "panel": "rgba(6, 18, 32, 0.74)",
+    "panelBorder": "rgba(127, 227, 212, 0.28)",
+    "focus": "#ffd479",
+    "controlBg": "rgba(127, 227, 212, 0.10)",
+    "controlHover": "rgba(127, 227, 212, 0.20)"
+  },
+  "speedBins": {
+    "count": 5,
+    "colors": ["#2a4b8d", "#2e7bd6", "#2fc7bd", "#ffd479", "#ff7a59"],
+    "trailOpacity": [0.34, 0.38, 0.42, 0.48, 0.55],
+    "trailWidth": [1.0, 1.1, 1.2, 1.4, 1.6],
+    "headRadius": 1.5,
+    "headOpacity": 0.92
+  },
+  "particles": {
+    "count": 480,
+    "minCount": 240,
+    "maxCount": 900,
+    "countStep": 60,
+    "trailPoints": 7,
+    "dt": 0.016666666666666666,
+    "scale": 0.16,
+    "wrap": true,
+    "seedDefault": 11918
+  },
+  "pointer": {
+    "radiusPx": 120,
+    "tangential": 0.9,
+    "inward": 0.2,
+    "decay": 0.92
+  },
+  "speedMultiplier": {
+    "default": 1.0,
+    "min": 0.25,
+    "max": 2.0,
+    "step": 0.25
+  },
+  "typography": {
+    "fontSans": "system-ui, -apple-system, 'Segoe UI', 'Microsoft YaHei', 'Noto Sans SC', sans-serif",
+    "fontSerif": "'Iowan Old Style', 'Palatino Linotype', 'Songti SC', 'Noto Serif SC', Georgia, serif",
+    "fontMono": "ui-monospace, 'Cascadia Mono', 'Consolas', monospace",
+    "titleDesktop": 44,
+    "titleMobile": 24,
+    "subtitleDesktop": 13,
+    "subtitleMobile": 11,
+    "uiDesktop": 12.5,
+    "uiMobile": 11.5,
+    "legendDesktop": 12,
+    "legendMobile": 11
+  },
+  "snapshot": {
+    "width": 1600,
+    "height": 900,
+    "fileName": "windfield-{seed}.svg",
+    "title": "群岛信风",
+    "subtitle": "ARCHIPELAGO TRADE WINDS · SYNTHETIC FIELD",
+    "footer": "虚构合成风场 · 非真实气象数据"
+  },
+  "basemap": {
+    "graticule": {
+      "step": 80,
+      "originX": 0,
+      "originY": 0
+    },
+    "islands": [
+      {
+        "id": "main",
+        "d": "M 388 392 C 410 340 470 312 520 318 C 570 300 616 322 640 356 C 672 360 700 392 694 430 C 720 452 708 492 674 506 C 660 540 612 556 566 544 C 530 566 474 556 444 530 C 402 532 372 498 380 464 C 352 444 360 410 388 392 Z"
+      },
+      {
+        "id": "east",
+        "d": "M 1028 560 C 1042 528 1082 508 1116 514 C 1152 500 1192 520 1204 548 C 1228 560 1232 592 1210 612 C 1196 640 1158 652 1124 644 C 1094 656 1056 642 1040 616 C 1016 606 1008 578 1028 560 Z"
+      },
+      {
+        "id": "south",
+        "d": "M 828 742 C 842 722 874 716 894 728 C 916 726 930 744 924 762 C 912 780 880 786 860 776 C 840 772 822 758 828 742 Z"
+      },
+      {
+        "id": "west",
+        "d": "M 232 688 C 244 672 268 668 284 678 C 300 678 310 694 304 708 C 292 722 266 726 250 716 C 234 712 224 698 232 688 Z"
+      }
+    ],
+    "contours": [
+      {
+        "d": "M 420 414 C 446 370 500 350 552 352 C 596 346 636 376 646 408 C 656 438 636 470 606 480 C 582 502 540 512 506 502 C 470 506 436 482 430 456 C 414 444 412 428 420 414 Z",
+        "opacity": 0.3
+      },
+      {
+        "d": "M 1050 566 C 1062 542 1096 528 1126 532 C 1158 522 1186 544 1192 566 C 1206 584 1196 608 1174 618 C 1152 634 1120 632 1096 622 C 1070 618 1048 596 1050 566 Z",
+        "opacity": 0.24
+      }
+    ]
+  }
+}
