@@ -1,0 +1,36 @@
+{
+  "check": "clawhunt-11918-windfield preview claims",
+  "seed": 11918,
+  "particleCount": 480,
+  "oracle_max_diff_px": 0.0,
+  "oracle_tolerance_px": 0.05,
+  "oracle_first_particles": [
+    {
+      "x": 1591.3676,
+      "y": 254.9171
+    },
+    {
+      "x": 420.0931,
+      "y": 25.2063
+    }
+  ],
+  "benchmark": {
+    "steps": 300,
+    "totalMs": 527.6,
+    "avgMs": 1.759,
+    "p95Ms": 2.2,
+    "maxMs": 2.9
+  },
+  "snapshot_bytes": 80548,
+  "snapshot_circles": 480,
+  "trail_colors": [
+    "#2a4b8d",
+    "#2e7bd6",
+    "#2fc7bd",
+    "#ffd479",
+    "#ff7a59"
+  ],
+  "console_errors": [],
+  "external_requests": [],
+  "all_passed": true
+}

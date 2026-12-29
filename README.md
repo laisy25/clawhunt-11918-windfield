@@ -13,7 +13,7 @@ This repository is the **runnable reference implementation preview** for a Visua
 - **Reusable UI**: play/pause (with `aria-pressed`), reset, density 240–900, speed 0.25–2.00, keyboard `Space`/`R`/`S`, `prefers-reduced-motion` pause with a 120-step still frame, 390×844 mobile layout.
 - **Standalone export**: `windfield-<seed>.svg` — 1600×900, title/legend/footer, current trails and heads, no script / external refs / bitmaps (≈80.5 KB).
 - **Reproducible QA API** `window.__windLab`: `reset({seed, particleCount})`, `pause()`, `step(n)`, `getState()`, `setPointer()`, `setSpeed()`, `snapshotSVG()`, `benchmark(steps)`.
-- **Verified numbers** (headless Chromium, 1600×900): 60-step positions match the independent Python oracle to **0.0000 px**; `benchmark(300)` avg ≈1.8 ms / p95 2.5 ms; export 480 circles, 80,552 bytes; no console errors; no network requests. All 30 automated checks passed in the full package (28 rubric checks + 2 sub-items).
+- **Verified numbers** (headless Chromium, 1600×900): 60-step positions match the independent Python oracle to **0.0000 px**; `benchmark(300)` avg ≈1.8 ms / p95 2.2–2.5 ms; export 480 circles, ≈80.5 KB; no console errors; no network requests. All 30 automated checks passed in the full package (28 rubric checks + 2 sub-items) — reproduce the public numbers with `python tests/check_claims.py` (writes `evidence/claims.json`).
 
 ## Run
 
@@ -29,6 +29,8 @@ python tools/build_data.py
 python input/generate_wind.py
 # independent Python recomputation
 python tests/oracle.py
+# re-run the browser + oracle proof of the README numbers (needs playwright)
+python tests/check_claims.py
 ```
 
 The page has **no runtime dependencies**: no build step, no CDN, no library, no network, no localStorage/cookie/analytics.
@@ -43,7 +45,8 @@ The page has **no runtime dependencies**: no build step, no CDN, no library, no 
 | `input/reference.png` | 1600×900 reference still (seed 11918, 240 steps, paused) |
 | `tools/build_data.py` | builds `data.js` from the two input JSONs |
 | `tests/oracle.py` | independent Python recomputation of the deterministic spec |
-| `evidence/` | wide / mobile / pointer / reduced screenshots, exported SVG, benchmark |
+| `tests/check_claims.py` | runs the app in Chromium and reproduces the README numbers (oracle diff, benchmark, export size) |
+| `evidence/` | wide / mobile / pointer / reduced screenshots, exported SVG, benchmark, `claims.json` |
 
 ## Disclosure, sources and licences
 
